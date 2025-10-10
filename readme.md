@@ -1,12 +1,4 @@
-Claro\! Organizar anotações de um pentest é fundamental. Um bom relatório em Markdown não só ajuda a entender os passos, mas também facilita a consulta futura.
 
-Aqui está uma versão do seu arquivo `.md` reorganizada para ficar mais clara, limpa e profissional. Eu usei cabeçalhos, blocos de código com destaque de sintaxe e listas para estruturar a informação.
-
-Você pode copiar e colar o conteúdo abaixo diretamente no seu arquivo.
-
------
-
------
 
 # Relatório de Pentest: Ataques de Força Bruta
 
